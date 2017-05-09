@@ -10,4 +10,4 @@ it is more easier with this small ActiveSubstringTextView class.
 
 You don't have to add any pod and make you app bigger.
 
-For more info read [ReadMe.me](ActiveSubstringTextView)
+For more info read [ReadMe.me](https://github.com/marekmand/ActiveSubstringTextView)
